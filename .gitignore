@@ -36,3 +36,7 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# Claude Code の個人設定
+CLAUDE.local.md
+.claude/settings.local.json
