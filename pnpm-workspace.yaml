@@ -5,3 +5,6 @@ allowBuilds:
 # miniflare（ローカル開発用）が引く undici の既知脆弱性を回避（GHSA-f72v-6w45-q472 ほか）
 overrides:
   undici: '>=7.30.1 <8'
+  # astro 7.4.13 更新で peer 解決が core@1 と runtime@2.0.0-beta を混在させ astro check が落ちるため 1.x に揃える
+  '@emnapi/core': ^1.11.3
+  '@emnapi/runtime': ^1.11.3
