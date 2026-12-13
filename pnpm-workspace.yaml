@@ -8,3 +8,5 @@ overrides:
   # astro 7.4.13 更新で peer 解決が core@1 と runtime@2.0.0-beta を混在させ astro check が落ちるため 1.x に揃える
   '@emnapi/core': ^1.11.3
   '@emnapi/runtime': ^1.11.3
+  # svgo 4.1.0 が css-what ^7 を固定しているため、修正版 8.1.0 に揃える（GHSA-2xp8-p559-r942 ほか）
+  css-what: ^8.1.0

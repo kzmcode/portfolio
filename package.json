@@ -13,7 +13,7 @@
     "deploy": "pnpm build && env -u CLOUDFLARE_API_TOKEN wrangler deploy"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/cloudflare": "^14.4.11",
     "@fontsource-variable/noto-sans-jp": "5.3.1",
     "astro": "^7.4.13",
     "drizzle-orm": "^0.45.4",
@@ -23,7 +23,7 @@
     "@astrojs/check": "^0.9.12",
     "@types/node": "^22.20.5",
     "typescript": "^6.0.3",
-    "wrangler": "^4.169.1",
+    "wrangler": "^4.173.1",
     "yaml": "2.9.1"
   }
 }
