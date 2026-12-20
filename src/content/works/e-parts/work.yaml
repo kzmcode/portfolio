@@ -1,0 +1,11 @@
+title: E-Parts
+category: INDIE
+device: pc
+platform: Web
+tools: JavaScript / Firebase / GAS
+year: "2026"
+month: 12
+published: true
+addedAt: 2026-12-20T07:22:59.352Z
+descriptionEn: A web app for managing a school's electronic parts. Students sign in with their school Google account, search for parts, and check out several items at once, and the stock goes down by exactly what they take. Admins can view, register, restock, and count all inventory, review the full in/out history, and print QR labels for the storage boxes.
+description: 学校の電子パーツを管理する Web アプリです。学生は学校の Google アカウントでログインし、部品を検索して複数の品目をまとめて持ち出すことができ、持ち出した分だけ在庫が減ります。管理者は全在庫の一覧・登録・補充・棚卸し・入出庫履歴を扱えるほか、保管箱に貼る QR ラベルも印刷できます。
