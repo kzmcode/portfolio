@@ -10,3 +10,6 @@ overrides:
   '@emnapi/runtime': ^1.11.3
   # svgo 4.1.0 が css-what ^7 を固定しているため、修正版 8.1.0 に揃える（GHSA-2xp8-p559-r942 ほか）
   css-what: ^8.1.0
+  # svgo 4.1.0 が css-select ^6（domutils 3.2.2）を引くため、domutils ^4 を使う css-select 7 に揃える（GHSA-42h4-gpjh-8xhf / GHSA-67qx-9g9r-35qr ほか）
+  css-select: ^7.0.0
+  domutils: ^4.1.0
